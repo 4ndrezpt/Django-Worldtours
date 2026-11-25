@@ -1,17 +1,48 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="{% static 'styles/styles.css'%}">
+	<script type="text/javascript" src="{% static 'scripts/index.js' %}" defer> </script>
 	<title>Asia Tours</title>
 </head>
 <body>
-<h1>Asia Tours Agency for World Tour with Django</h1>
+    <nav>
+        <div>
+	<ul class="Nav-Menu">
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+	</ul>
+        </div>
+        <h3>worldtour</h3>
+        <div>
+	<ul class="Settings-Menu">
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+		<li><a href=""></a></li>
+	</ul>
+        </div>
+    </nav>
+<h1>Asia Tours Agency</h1>
+<main>
 <h2>Asia Tours Schedule</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, et? Repudiandae nihil voluptatum aliquam officiis? Ratione, eligendi corporis esse est nesciunt nemo fuga, quod sit aperiam soluta, accusamus ducimus omnis.</p>
 <ul>
     {% for tour in tours %}
     <li>{{ tour }}</li>
     {% endfor %}
 </ul>
+
+</main>
+<footer>
+<p>Copyright</p>
+</footer>
 </body>
 </html>

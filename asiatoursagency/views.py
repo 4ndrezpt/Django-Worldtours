@@ -1,7 +1,8 @@
 from django.shortcuts import render, HttpResponse
 from .models import Tour
 
-
+def home(request):
+    return render(request, "index.html")
 # Create your views here.
 def index(request):
     tours = Tour.objects.all()
